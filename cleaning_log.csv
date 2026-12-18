@@ -4,3 +4,4 @@ c2_customer_dublikat,customers,2208,2180,28,unikallıq,"28 customer_id iki dəf�
 c3_telefon_format,customers,2180,2180,2180,ardıcıllıq,"'+994 50 ...', '050-...', '(055) ...' -> +994XXXXXXXXX"
 c4_email_boş_saxlanıldı,customers,2180,2180,96,tamlıq,96 müştərinin emaili yoxdur; gəlir analizinə təsir etmir -> saxlanıldı
 o1_sifariş_dublikat,orders,61518,61180,338,unikallıq,338 sətir bütün sütunları ilə təkrardır (eyni order_id) -> silindi
+o2_amount_N/A_silindi,orders,61180,61026,154,tamlıq,amount ədəd deyil (['N/A']); doldurmaq (median) gəliri uydurmaq olardı -> silindi
