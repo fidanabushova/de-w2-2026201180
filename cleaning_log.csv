@@ -6,3 +6,4 @@ c4_email_boş_saxlanıldı,customers,2180,2180,96,tamlıq,96 müştərinin email
 o1_sifariş_dublikat,orders,61518,61180,338,unikallıq,338 sətir bütün sütunları ilə təkrardır (eyni order_id) -> silindi
 o2_amount_N/A_silindi,orders,61180,61026,154,tamlıq,amount ədəd deyil (['N/A']); doldurmaq (median) gəliri uydurmaq olardı -> silindi
 o3_mənfi_məbləğ_silindi,orders,61026,60760,266,düzgünlük,"amount < 0, status bölgüsü {'completed': 135, 'cancelled': 71, 'new': 60} — qaytarma statusu yoxdur -> silindi"
+o4_outlier_karantin,orders,60760,60665,95,dəqiqlik,"amount > 1530: normal max 870.99, outlier min 2705.00; bu 95 sətir ümumi məbləğin 46.3%-i idi -> results/outliers_quarantine.csv"
