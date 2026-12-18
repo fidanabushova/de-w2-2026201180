@@ -8,3 +8,4 @@ o2_amount_N/A_silindi,orders,61180,61026,154,tamlıq,amount ədəd deyil (['N/A'
 o3_mənfi_məbləğ_silindi,orders,61026,60760,266,düzgünlük,"amount < 0, status bölgüsü {'completed': 135, 'cancelled': 71, 'new': 60} — qaytarma statusu yoxdur -> silindi"
 o4_outlier_karantin,orders,60760,60665,95,dəqiqlik,"amount > 1530: normal max 870.99, outlier min 2705.00; bu 95 sətir ümumi məbləğin 46.3%-i idi -> results/outliers_quarantine.csv"
 o5_gələcək_tarix_silindi,orders,60665,60548,117,vaxtında olma,tarix 2026-dan sonradır {'15.03.2027': 117}; dd.mm.yyyy formatı datetime-a çevrildi
+o6_status_kiçik_hərf,orders,60548,60548,15065,ardıcıllıq,"'Completed' -> 'completed'; nəticədə ['cancelled', 'completed', 'new']"
