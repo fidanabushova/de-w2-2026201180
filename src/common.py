@@ -6,7 +6,7 @@ import csv
 import re
 from pathlib import Path
 
-STUDENT_ID = "M2026201180"
+STUDENT_ID = "2026201180"
 
 # gen_w2.py ID-ni int() ilə oxuyur, "M" hərfi qəbul olunmur -> yalnız rəqəmlər (DECISIONS.md, Q1)
 SEED_ID = int(re.sub(r"\D", "", STUDENT_ID))

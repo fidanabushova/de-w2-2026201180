@@ -1,4 +1,4 @@
-# Qərar jurnalı · M2026201180
+# Qərar jurnalı · 2026201180
 
 ## Q1. Generatora hansı ID verilir
 - **Seçim:** `python gen_w2.py 2026201180`, yəni ID-nin rəqəm hissəsi.

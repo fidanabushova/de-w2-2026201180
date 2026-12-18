@@ -1,4 +1,4 @@
-# Həftə 2 — Hesabat · Fidan Abuşova · ID M2026201180 · M656a
+# Həftə 2 — Hesabat · Fidan Abuşova · ID 2026201180 · M656a
 
 **Data:** `python gen_w2.py 2026201180` (səbəb: DECISIONS.md, Q1) → `orders_2026201180.csv`, `customers_2026201180.jsonl`.
 

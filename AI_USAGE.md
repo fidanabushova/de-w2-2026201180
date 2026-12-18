@@ -13,3 +13,7 @@
 - Nəticələri, hesabatı və kodu yoxladım və müdafiəyə hazırlaşdım.
 
 **Müdafiədə izah etməli olduğum yerlər:** hər təmizləmə addımı (`c1`–`c4`, `o1`–`o6`) və onların ardıcıllığı, outlier həddinin necə tapıldığı (`src/rules.py`), `validate="many_to_one"` və `indicator=True`, qaydalardan biri dəyişəndə sətir sayının necə dəyişdiyi.
+
+
+## GitHub-a köçürmə
+18.12.2026: ChatGPT təqdim edilmiş ZIP paketindəki Git mərhələlərini Fidanın GitHub repository-sinə köçürdü; hesabat və kodda ID rəqəm formasında göstərildi. İlkin ölçmələr, mövcud ekran görüntüləri və nəticələr paketdən götürülüb; ChatGPT bu ölçmələri yenidən icra etməyib. GitHub-da commit-lər köçürmə vaxtı yaradılıb, əvvəlki commit SHA-ları orijinal paketə aiddir.

@@ -11,8 +11,8 @@ Bütün iş təxminən 1 saat çəkir.
 ## 0. Hazırlıq
 
 1. Python 3.12 və Git artıq quraşdırılıbsa (Həftə 1), bu addımı keçin. Yoxdursa, Həftə 1 təlimatındakı kimi quraşdırın.
-2. Bu qovluğu Masaüstünə köçürün və adını dəyişin: **`de-w2-M2026201180`**.
-3. **ID-ni yoxlayın:** `src\common.py`-də `STUDENT_ID = "M2026201180"` yazılıb. Fərqlidirsə, burada düzəldin.
+2. Bu qovluğu Masaüstünə köçürün və adını dəyişin: **`de-w2-2026201180`**.
+3. **ID-ni yoxlayın:** `src\common.py`-də `STUDENT_ID = "2026201180"` yazılıb. Fərqlidirsə, burada düzəldin.
 4. Qovluğu açın, ünvan sətrinə `powershell` yazıb Enter basın.
 
 ```powershell
@@ -138,10 +138,10 @@ git commit -m "Ekran görüntüsü: git log"
 
 ## Addım 7 — GitHub və təhvil
 
-1. https://github.com/new səhifəsində **`de-w2-M2026201180`** adlı **Public** repozitoriya yaradın.
-2. `<istifadəçi-adınız>` yerinə öz GitHub adınızı yazın:
+1. https://github.com/new səhifəsində **`de-w2-2026201180`** adlı **Public** repozitoriya yaradın.
+2. `fidanabushova` yerinə öz GitHub adınızı yazın:
 ```powershell
-git remote add origin https://github.com/<istifadəçi-adınız>/de-w2-M2026201180.git
+git remote add origin https://github.com/fidanabushova/de-w2-2026201180.git
 git push -u origin main
 ```
 3. Classroom-da linki əlavə edib **Turn in** basın.
@@ -151,7 +151,7 @@ git push -u origin main
 ```powershell
 python src\make_word.py
 ```
-**`Hefte2_M2026201180.docx`** yaranır. İçində adınız, ID, qrup, GitHub linki, ümumi nəticə, təmizləmə jurnalı, 6 keyfiyyət ölçüsü, pivot, pandas/Polars cədvəli, 8 ekranınız və hesabat olur. Bütün rəqəmlər sizin nəticələrinizdən avtomatik götürülür.
+**`Hefte2_2026201180.docx`** yaranır. İçində adınız, ID, qrup, GitHub linki, ümumi nəticə, təmizləmə jurnalı, 6 keyfiyyət ölçüsü, pivot, pandas/Polars cədvəli, 8 ekranınız və hesabat olur. Bütün rəqəmlər sizin nəticələrinizdən avtomatik götürülür.
 
 ---
 
